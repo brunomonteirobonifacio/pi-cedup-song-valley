@@ -1,0 +1,21 @@
+.btn-excluir {
+    background-color: #BF0A30;
+    color: #FFF;
+}
+
+.btn-voltar-exclusao {
+    background-color: #f0f0f0
+}
+
+.texto-grave {
+    color: #BF0A30;
+}
+
+.my-progress-bar {
+    background-color: #FFF;
+    
+}
+
+.my-progress-bar::-webkit-progress-bar {
+    background-color: #fff;
+}
